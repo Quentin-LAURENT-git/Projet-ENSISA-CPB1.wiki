@@ -1,6 +1,6 @@
 ### À  travers ce projet, nous allons étudier les points suivants:
 
-- [Le montage du système.](https://github.com/Quentin-LAURENT-git/Projet-ENSISA-CPB1/wiki/1- Montage:)
+- [Le montage du système.](https://github.com/Quentin-LAURENT-git/Projet-ENSISA-CPB1/wiki/1--Montage-:)
 
 - Les limitations causées par les aberration optique.
 
