@@ -32,3 +32,10 @@ Dans les deux cas une aberration de distorsion se caractérise par une déformat
 
 <img width="50%" height="20%" alt="Coma" src="https://github.com/user-attachments/assets/e0d4a9a8-8cb0-4e94-a025-611c78341b90" />
 
+# Comment corriger les aberrations optiques:
+
+Il existe plusieurs moyens de minimiser les aberrations optiques :
+
+- Post traitement  ([Corrections logicielles])
+- Utiliser des lentilles achromatiques ou apochromatiques.
+- Diminuer l'ouverture du  diaphragme afin de réduire les rayons lumineux qui entrent dans la périphérie de l'objectif.
