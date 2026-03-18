@@ -2,7 +2,7 @@
 
 - [Le montage du système.](1-Montage)
 
-- Les limitations causées par les aberration optique.
+- [Les limitations causées par les aberration optique.](2-Aberrations-optiques)
 
 - Les corrections logicielles des aberrations optiques.
 
