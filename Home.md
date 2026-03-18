@@ -1,6 +1,6 @@
 ### À  travers ce projet, nous allons étudier les points suivants:
 
-- [Le montage du système.][1--Motage-:]
+- [Le montage du système.][1--Montage-:]
 
 - Les limitations causées par les aberration optique.
 
