@@ -4,7 +4,7 @@
 Dans le cas parfait, lorsque la lumière passe dans l’objectif, celle-ci est déviée de façon uniforme sans créer de distorsion, le capteur reçoit donc une image identique et à l’envers de l’objet.
 Ici, on prend pour exemple un objectif avec une focale fixe de 50 mm et une ouverture maximale de f/1.8.
 
-
+- Figure 1: Schema du cas idéal sans aberrations
 <img width="50%" height="20%" alt="CasParfait" src="https://github.com/user-attachments/assets/815c972f-1f7d-403d-a0a9-ff0093b21533" />
 
 
@@ -16,6 +16,7 @@ On parle d’aberrations chromatiques lorsque sur les bords des objets visionné
 
 Les aberrations chromatiques sont une conséquence du phénomène de réfraction qui sépare la lumière en plusieurs faisceaux lumineux de différentes longueurs d’ondes (couleur) lorsque la vitesse du rayon initial est modifiée en changeant de milieu (ici la lumière change de milieu en passant à travers l’objectif).
 
+- Figure 2 : Schema d'une aberration chromatique
 <img width="50%" height="20%" alt="chromatiques" src="https://github.com/user-attachments/assets/8939718a-cbd2-49dd-944a-7212bf81a480" />
 
 # B- La formation des aberrations géométriques:
@@ -26,10 +27,13 @@ Il existe plusieurs types d'aberrations géométriques:
 Cette aberration peut prendre la forme d'un barillet (voir schéma) ou d'un coussinet ( grille dans laquelle les lignes sont courbées vers l'intérieur).
 Dans les deux cas une aberration de distorsion se caractérise par une déformation des lignes droites en périphérie de l'image.
 
+- Figure 3 Schema d'une aberration de distortion :
 <img width="50%" height="20%" alt="Géométriques" src="https://github.com/user-attachments/assets/486277c2-9927-4b2b-98d2-650f9b17a2e5" />
 
 -L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
 
+
+- Figure 4 Schema d'une aberration de coma : 
 <img width="50%" height="20%" alt="Coma" src="https://github.com/user-attachments/assets/e0d4a9a8-8cb0-4e94-a025-611c78341b90" />
 
 # Comment corriger les aberrations optiques:
