@@ -13,9 +13,23 @@ Cependant, le cas parfait n’est pas possible car lorsqu’un objectif reçoit 
 Il se forme alors ce que l’on appelle des aberrations chromatiques et géométriques.
 
 ## A-La formation des aberrations chromatiques:
-On parle d’aberrations chromatiques lorsque sur les bords des objets visionnés à travers une lentille se forment des franges colorées.
+On parle d’aberrations chromatiques lorsque sur les bords des objets visionnés à travers une lentille se forment des franges 
+
+Les aberrations chromatiques sont une conséquence du phénomène de réfraction qui sépare la lumière en plusieurs faisceaux lumineux de différentes longueurs d’ondes (couleur) lorsque la vitesse du rayon initial est modifiée en changeant de milieu (ici la lumière change de milieu en passant à travers l’objectif).
 
 <img width="50%" height="20%" alt="chromatiques" src="https://github.com/user-attachments/assets/8939718a-cbd2-49dd-944a-7212bf81a480" />
 
-Les aberrations chromatiques sont une conséquence du phénomène de réfraction qui sépare la lumière en plusieurs faisceaux lumineux de différentes longueurs d’ondes (couleur) lorsque la vitesse du rayon initial est modifiée en changeant de milieu (ici la lumière change de milieu en passant à travers l’objectif).
+## B- La formation des aberrations géométriques:
+
+On parle d'aberrations géométriques lorsque l'image observée à travers la lentille (ici l'objectif) est déformée par rapport à l'objet initial.
+Il existe plusieurs types d'aberrations géométriques:
+-La plus courante est l'aberration de distorsion qui se forme lorsque les rayons qui arrivent en périphérie de la lentille ne convergent pas en un même foyer. 
+Cette aberration peut prendre la forme d'un barillet (voir schéma) ou d'un coussinet ( grille dans laquelle les lignes sont courbées vers l'intérieur).
+Dans les deux cas une aberration de distorsion se caractérise par une déformation des lignes droites en périphérie de l'image.
+
+<img width="50%" height="20%" alt="Géométriques" src="https://github.com/user-attachments/assets/486277c2-9927-4b2b-98d2-650f9b17a2e5" />
+
+-L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
+
+<img width="50%" height="20%" alt="Coma" src="https://github.com/user-attachments/assets/e0d4a9a8-8cb0-4e94-a025-611c78341b90" />
 
