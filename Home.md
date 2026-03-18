@@ -4,7 +4,7 @@
 
 - [Les limitations causées par les aberration optique.](2-Aberrations-optiques)
 
-- Les corrections logicielles des aberrations optiques.
+- [Les corrections logicielles des aberrations optiques.](3-Corrections-optiques-logicielles)
 
 - L'acquisition et le traitement de flux video avec OpenCV en python.
 
