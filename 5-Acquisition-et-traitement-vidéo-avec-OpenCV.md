@@ -35,12 +35,16 @@ Pour passer l'image en binaire, deux fonctions existent la fonction cv2.Canny() 
 ```python 
 _,binary = cv2.threshold(gray, 127, 255, cv2.THRESH_BINARY_INV)
 ```
-Cette fonction prend en paramètres une image en niveau de gris, les limites du seuil utilisé et la fonction cv2.THRESH_BINARY_INV qui indique ce sont les zones sombres de l'image qui prennent la valeur 255
+Cette fonction prend en paramètres une image en niveau de gris, les limites du seuil utilisé et la fonction cv2.THRESH_BINARY_INV qui indique ce sont les zones sombres de l'image qui prennent la valeur 255.
 
 - La fonction cv2.Canny renvoie une image binaire en détectant les bords des objets grâce aux variations d'intensité :
 ```python 
 binary = cv2.Canny(gray, 100, 200)
 ```
+Cette fonction prend en paramètres une image en niveaux de gris ainsi les intensités minimales et maximales pour lesquelles les pixels prennent la valeur 255. 
+
+Dans notre cas, on va privilégier la fonction cv2.Canny qui permet de récupérer les bords de manière plus précise y compris lorsque la coleur de l'objet se rapproche de la couleur de l'arrière plan.
+
 
 ## Détection des contours :
 Pour pouvoir avoir les contours d'un objet, on utilise la fonction cv2.findCountours():
