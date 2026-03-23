@@ -4,14 +4,14 @@ Pour pouvoir capturer un flux video, on utilise la librairie OpenCV:
 ```python
 import cv2 ''' On importe OpenCV(cv2) '''
 
-cap= cv2.VideoCapture(2) ''' On crée une variable cap qui reçoit le flux video. '''
+cap= cv2.VideoCapture(2) ''' On crée une variable cap qui récupère le flux video. '''
 
 while True: ''' On initie une boucle qui permet d'afficher chaque frame du flux vidéo. '''
 
     ret,frame=cap.read() ''' On crée une variable ret (booléen) qui renvoie True si cap enregistre un flux vidéo 
-                             et une variable frame (numpy array) qui stocke l'information du flux vidéo. '''
+                             et une variable frame (numpy.ndarray) qui stocke l'information du flux vidéo. '''
 
-    if not ret: break  ''' On arrête la boucle si la variable ret est fausse. '''
+    if not ret: break  ''' On arrête la boucle si la variable ret vaut false. '''
 
     cv2.imshow('1',frame)  ''' On affiche l'image contenue dans frame dans une nouvelle fenêtre nommée "1" '''
 
