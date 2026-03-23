@@ -44,3 +44,11 @@ Il existe plusieurs moyens de minimiser les aberrations optiques :
 - Post traitement  ([Corrections logicielles](3-Corrections-optiques-logicielles))
 - Utiliser des lentilles achromatiques ou apochromatiques.
 - Diminuer l'ouverture du  diaphragme afin de réduire les rayons lumineux qui entrent dans la périphérie de l'objectif.
+
+#Suite du wiki
+
+4. [Les corrections logicielles des aberrations optiques.](4-Corrections-optiques-logicielles)
+
+5. [L'acquisition et le traitement de flux vidéo avec OpenCV en python.](5-Acquisition-et-traitement-vidéo-avec-OpenCV)
+
+6. [Les différentes mesures possibles grâce à notre montage.](6-Les-différentes-mesures-possibles)
