@@ -14,9 +14,9 @@ while True: ''' On initie une boucle qui permet d'afficher chaque frame du flux 
 
     cv2.imshow('1',frame)  ''' On affiche l'image contenue dans frame dans une nouvelle fenêtre nommée "1" '''
 
-    if cv2.waitKey(1) & 0xFF == ord('q'): break
+    if cv2.waitKey(1) & 0xFF == ord('q'): break ''' On arrête la boucle si la touche "q" est pressée '''
 
 
-cap.release()
-cv2.destroyAllWindows()
+cap.release() ''' On détache la variable cap du flux video pour pouvoir réutiliser la camera '''
+cv2.destroyAllWindows() ''' On ferme toutes les fenêtres ouvertes par le programme '''
 ```
