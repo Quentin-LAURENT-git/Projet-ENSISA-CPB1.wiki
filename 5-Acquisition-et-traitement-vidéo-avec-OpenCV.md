@@ -21,3 +21,26 @@ while True: ''' On initie une boucle qui permet d'afficher chaque frame du flux 
 cap.release() ''' la variable cap abandonne le contrôle de la camera pour ne pas bloquer les autres programmes '''
 cv2.destroyAllWindows() ''' On ferme toutes les fenêtres ouvertes par le programme '''
 ```
+
+# B- Traitement de l'image :
+## Image binaire :
+Afin de pouvoir extraire les contours de l'objet que l'on souhaite mesurer, nous devons tout d'abord passer l'image en binaire. Pour cela, on passe dans un premier temps l'image en niveau de gris gâce à la fonction suivante :
+```python
+gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+```
+Pour passer l'image en binaire, deux foctions existent la fonction cv2.Canny() et la fonction cv2.threshold().
+- La fonction cv2.threshold renvoie une image binaire selon un seuil fixé :
+```python 
+_,binary = cv2.threshold(gray, 127, 255, cv2.THRESH_BINARY_INV) ''' cv2.THRESH_BINARY_INV permet de mettre en évidence les contours sombres '''
+```
+- La fonction cv2.Canny renvoie une image binaire en détectant les bords des objets grâce aux variations d'intensité :
+```python 
+binary = cv2.Canny(gray, 100, 200)
+```
+
+## Détection des contours :
+Pour pouvoir avoir les contours d'un objet, on utilise la fonction cv2.findCountours():
+```python
+contours, _ = cv2.findContours(binary, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+```
+Cette fonction prend en paramètres une image binaire ainsi que cv2.RETR_EXTERNAL qui indique que la fonction ne renvoie que les contours externes de l'objet et CV2.CHAIN_APPROX_NONE  qui indique que la fonction ne réduit pas le nombre de 
