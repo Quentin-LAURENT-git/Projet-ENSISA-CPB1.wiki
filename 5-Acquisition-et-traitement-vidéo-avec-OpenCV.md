@@ -24,15 +24,18 @@ cv2.destroyAllWindows() ''' On ferme toutes les fenêtres ouvertes par le progra
 
 # B- Traitement de l'image :
 ## Image binaire :
+Une image binaire est une image où les pixels ont soit la valeur 0 soit 255 selon différents critères
 Afin de pouvoir extraire les contours de l'objet que l'on souhaite mesurer, nous devons tout d'abord passer l'image en binaire. Pour cela, on passe dans un premier temps l'image en niveau de gris gâce à la fonction suivante :
 ```python
 gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
 ```
-Pour passer l'image en binaire, deux foctions existent la fonction cv2.Canny() et la fonction cv2.threshold().
+Pour passer l'image en binaire, deux fonctions existent la fonction cv2.Canny() et la fonction cv2.threshold().
 - La fonction cv2.threshold renvoie une image binaire selon un seuil fixé :
 ```python 
-_,binary = cv2.threshold(gray, 127, 255, cv2.THRESH_BINARY_INV) ''' cv2.THRESH_BINARY_INV permet de mettre en évidence les contours sombres '''
+_,binary = cv2.threshold(gray, 127, 255, cv2.THRESH_BINARY_INV)
 ```
+Cette fonction prend en paramètres une image en niveau de gris, les limites du seuil utilisé et la fonction cv2.THRESH_BINARY_INV qui indique ce sont les zones sombres de l'image qui prennent la valeur 255
+
 - La fonction cv2.Canny renvoie une image binaire en détectant les bords des objets grâce aux variations d'intensité :
 ```python 
 binary = cv2.Canny(gray, 100, 200)
@@ -43,5 +46,5 @@ Pour pouvoir avoir les contours d'un objet, on utilise la fonction cv2.findCount
 ```python
 contours, _ = cv2.findContours(binary, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
 ```
-Cette fonction prend en paramètres une image binaire ainsi que cv2.RETR_EXTERNAL qui indique que la fonction ne renvoie que les contours externes de l'objet et CV2.CHAIN_APPROX_NONE  qui indique que la fonction ne réduit pas le nombre de points utilisé pour calculer les contours.
+Cette fonction prend en paramètres une image binaire, ainsi que les fonctions cv2.RETR_EXTERNAL qui indique que la fonction ne renvoie que les contours externes de l'objet et CV2.CHAIN_APPROX_NONE  qui indique que la fonction ne réduit pas le nombre de points utilisés pour calculer les contours.
 On évite les appoximations afin d'avoir des mesures du périmètre et de la surface occupée par l'objet le plus précis possible. 
