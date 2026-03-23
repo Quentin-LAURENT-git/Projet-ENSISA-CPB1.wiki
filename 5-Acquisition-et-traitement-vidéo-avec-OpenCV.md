@@ -62,3 +62,4 @@ Cette fonction prend en paramètres l'image sur laquelle les contours seront des
 Ainsi, lorsque l'on affiche l'image contenue dans frame avec cv.imshow("1",frame), les contours s'affichent par dessus l'image originale.
 
 # Suite du wiki :
+6. [Les différentes mesures possibles grâce à notre montage.](6-Les-différentes-mesures-possibles)
