@@ -1,4 +1,4 @@
-### À  travers ce projet, nous allons étudier les points suivants:
+# À  travers ce projet, nous allons étudier les points suivants:
 
 - [Le montage du système.](2-Montage)
 
