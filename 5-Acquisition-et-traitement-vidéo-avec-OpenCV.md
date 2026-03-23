@@ -24,7 +24,8 @@ cv2.destroyAllWindows() ''' On ferme toutes les fenêtres ouvertes par le progra
 
 # B- Traitement de l'image :
 ## Image binaire :
-Une image binaire est une image où les pixels ont soit la valeur 0 soit 255 selon différents critères
+Une image binaire est une image où les pixels ont soit la valeur 0 soit 255 selon différents critères.
+
 Afin de pouvoir extraire les contours de l'objet que l'on souhaite mesurer, nous devons tout d'abord passer l'image en binaire. Pour cela, on passe dans un premier temps l'image en niveau de gris gâce à la fonction suivante :
 ```python
 gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
