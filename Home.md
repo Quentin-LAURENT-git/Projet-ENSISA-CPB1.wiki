@@ -8,6 +8,6 @@
 
 - [Les corrections logicielles des aberrations optiques.](4-Corrections-optiques-logicielles)
 
-- [L'acquisition et le traitement de flux video avec OpenCV en python.](5-Acquisition-et-traitement-video-avec-OpenCV)
+- [L'acquisition et le traitement de flux vidéo avec OpenCV en python.](5-Acquisition-et-traitement-vidéo-avec-OpenCV)
 
 - Les différentes mesures possibles grâce à notre montage.
