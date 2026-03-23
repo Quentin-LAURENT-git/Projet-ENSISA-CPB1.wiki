@@ -12,7 +12,7 @@ while True: ''' On initie une boucle qui permet d'afficher chaque frame du flux 
 
     if not ret: break  ''' On arrête la boucle si la variable ret est fausse. '''
 
-    cv2.imshow('1',frame)
+    cv2.imshow('1',frame)  ''' On affiche l'image contenue dans frame dans une nouvelle fenêtre nommée "1" '''
 
     if cv2.waitKey(1) & 0xFF == ord('q'): break
 
