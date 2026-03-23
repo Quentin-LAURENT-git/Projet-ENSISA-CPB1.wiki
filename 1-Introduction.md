@@ -1,4 +1,4 @@
-#Description du projet.
+# Description du projet.
 
 À travers ce projet, nous allons mettre en place de la métrologie grâce à un flux vidéo. Ainsi, nous allons utiliser la librairie OpenCV (cv2) sur python. 
 
