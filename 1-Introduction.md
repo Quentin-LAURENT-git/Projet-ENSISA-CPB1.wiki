@@ -8,7 +8,7 @@ Ce projet vise à mettre en place un système de métrologie en temps réel grâ
 - Ce système peut également servir à créer des plans de coupe à l'échelle en mesurant la surface qu'un objet occupe sur l'image.
 
 
-
+# Suite du wiki:
 
 2. [Le montage du système.](2-Montage)
 
