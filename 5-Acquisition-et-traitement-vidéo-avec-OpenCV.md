@@ -53,3 +53,12 @@ contours, _ = cv2.findContours(binary, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
 ```
 Cette fonction prend en paramètres une image binaire, ainsi que les fonctions cv2.RETR_EXTERNAL qui indique que la fonction ne renvoie que les contours externes de l'objet et CV2.CHAIN_APPROX_NONE  qui indique que la fonction ne réduit pas le nombre de points utilisés pour calculer les contours.
 On évite les appoximations afin d'avoir des mesures du périmètre et de la surface occupée par l'objet le plus précis possible. 
+
+## Affichage des contours :
+Afin d'aficher les contours de notre objet sur notre flux vidéo inital en couleur, nous devons utiliser la fonction suivante :
+```python 
+cv2.drawContours(frame,contours,-1,(0,255,0),2)
+```
+Cette fonction prend en paramètres l'image sur laquelle les contours seront dessinés (frame), le tableau contenant tous les contours (contours) l'indice du contour que l'on veut dessiner (ici on choisit -1 qui dessine tous les contours du tableau), la couleur du contour (triplet donnant la valeur RVB de la couleur), ainsi que l'épaisseur du contour. 
+
+Ainsi, lorsque l'on affiche l'image contenue dans frame avec cv.imshow("1",frame), les contours s'affichent par dessus l'image originale.
