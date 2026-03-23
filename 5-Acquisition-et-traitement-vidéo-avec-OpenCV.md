@@ -43,4 +43,5 @@ Pour pouvoir avoir les contours d'un objet, on utilise la fonction cv2.findCount
 ```python
 contours, _ = cv2.findContours(binary, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
 ```
-Cette fonction prend en paramètres une image binaire ainsi que cv2.RETR_EXTERNAL qui indique que la fonction ne renvoie que les contours externes de l'objet et CV2.CHAIN_APPROX_NONE  qui indique que la fonction ne réduit pas le nombre de 
+Cette fonction prend en paramètres une image binaire ainsi que cv2.RETR_EXTERNAL qui indique que la fonction ne renvoie que les contours externes de l'objet et CV2.CHAIN_APPROX_NONE  qui indique que la fonction ne réduit pas le nombre de points utilisé pour calculer les contours.
+On évite les appoximations afin d'avoir des mesures du périmètre et de la surface occupée par l'objet le plus précis possible. 
