@@ -10,7 +10,7 @@
 
 - Depuis l'ordinateur, on commence l'acquisition.
 
-#Suite du wiki :
+# Suite du wiki :
 
 3. [Les limitations causées par les aberrations optiques.](3-Aberrations-optiques)
 
