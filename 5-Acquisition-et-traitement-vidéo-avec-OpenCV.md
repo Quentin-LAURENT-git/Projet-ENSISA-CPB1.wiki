@@ -37,17 +37,15 @@ _,binary = cv2.threshold(gray, 127, 255, cv2.THRESH_BINARY_INV)
 ```
 Cette fonction prend en paramètres une image en niveau de gris, les limites du seuil utilisé et la fonction cv2.THRESH_BINARY_INV qui indique ce sont les zones sombres de l'image qui prennent la valeur 255.
 
-- La fonction cv2.Canny renvoie une image binaire en détectant les bords des objets grâce aux variations d'intensité :
+- La fonction cv2.Canny détecte les contours en utilisant les variations d’intensité et deux seuils pour filtrer les bords :
 ```python 
 binary = cv2.Canny(gray, 100, 200)
 ```
-Cette fonction prend en paramètres une image en niveaux de gris ainsi les intensités minimales et maximales pour lesquelles les pixels prennent la valeur 255. 
-
 Dans notre cas, on va privilégier la fonction cv2.Canny qui permet de récupérer les bords de manière plus précise y compris lorsque la coleur de l'objet se rapproche de la couleur de l'arrière plan.
 
 
 ## Détection des contours :
-Pour pouvoir avoir les contours d'un objet, on utilise la fonction cv2.findCountours():
+Pour pouvoir avoir les contours d'un objet, on utilise la fonction cv2.findContours():
 ```python
 contours, _ = cv2.findContours(binary, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
 ```
@@ -59,6 +57,6 @@ Afin d'aficher les contours de notre objet sur notre flux vidéo inital en coule
 ```python 
 cv2.drawContours(frame,contours,-1,(0,255,0),2)
 ```
-Cette fonction prend en paramètres l'image sur laquelle les contours seront dessinés (frame), le tableau contenant tous les contours (contours) l'indice du contour que l'on veut dessiner (ici on choisit -1 qui dessine tous les contours du tableau), la couleur du contour (triplet donnant la valeur RVB de la couleur), ainsi que l'épaisseur du contour. 
+Cette fonction prend en paramètres l'image sur laquelle les contours seront dessinés (frame), le tableau contenant tous les contours (contours) l'indice du contour que l'on veut dessiner (ici on choisit -1 qui dessine tous les contours du tableau), la couleur du contour (triplet donnant la valeur BVR de la couleur), ainsi que l'épaisseur du contour. 
 
 Ainsi, lorsque l'on affiche l'image contenue dans frame avec cv.imshow("1",frame), les contours s'affichent par dessus l'image originale.
