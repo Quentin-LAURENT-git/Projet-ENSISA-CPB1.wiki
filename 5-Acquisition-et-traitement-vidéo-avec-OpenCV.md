@@ -18,6 +18,6 @@ while True: ''' On initie une boucle qui permet d'afficher chaque frame du flux 
     if cv2.waitKey(1) & 0xFF == ord('q'): break ''' On arrête la boucle si la touche "q" est pressée '''
 
 
-cap.release() ''' On détache la variable cap du flux video pour pouvoir réutiliser la camera '''
+cap.release() ''' la variable cap abandonne le contrôle de la camera pour ne pas bloquer les autres programmes '''
 cv2.destroyAllWindows() ''' On ferme toutes les fenêtres ouvertes par le programme '''
 ```
