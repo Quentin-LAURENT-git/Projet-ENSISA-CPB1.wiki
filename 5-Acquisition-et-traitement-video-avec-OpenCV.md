@@ -1,4 +1,4 @@
-#A- Capture du flux vidéo :
+# A- Capture du flux vidéo :
 Pour pouvoir capturer un flux video, on utilise la librairie OpenCV:
 
 ```python
