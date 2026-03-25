@@ -25,18 +25,25 @@ Les aberrations chromatiques sont une conséquence du phénomène de réfraction
 On parle d'aberrations géométriques lorsque l'image observée à travers la lentille (ici l'objectif) est déformée par rapport à l'objet initial.
 Il existe plusieurs types d'aberrations géométriques:
 -La plus courante est l'aberration de distorsion qui se forme lorsque les rayons qui arrivent en périphérie de la lentille ne convergent pas en un même foyer. 
-Cette aberration peut prendre la forme d'un barillet (voir schéma) ou d'un coussinet ( grille dans laquelle les lignes sont courbées vers l'intérieur).
-Dans les deux cas une aberration de distorsion se caractérise par une déformation des lignes droites en périphérie de l'image.
 
 - Figure 3 Schema d'une aberration de distortion :
 
 <img width="50%" height="20%" alt="Aberrations de distortion" src="https://github.com/user-attachments/assets/f5c1800f-8e84-41c2-8afe-2eb3d5583c28" />
 
+Cette aberration peut prendre la forme d'un barillet ou d'un coussinet en fonction de la position du diaphragme.
+Dans les deux cas une aberration de distorsion se caractérise par une déformation des lignes droites en périphérie de l'image.
+Une association de lentilles convegentes et divergentes avant et après l'objectif permettent de minimiser la distortion.
+
+- figure 4 : Schema des différents types de distortion en fonction de la position du diaphragme par rapport à la lentille :
+
+<img width="50%" height="20%" alt="Lens_distorsion" src="https://github.com/user-attachments/assets/8e647a5f-d505-4210-8c99-36cd516535e8" />
+
+
 
 -L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
 
 
-- Figure 4 Schema d'une aberration de coma : 
+- Figure 5 Schema d'une aberration de coma : 
 <img width="50%" height="20%" alt="Coma" src="https://github.com/user-attachments/assets/e0d4a9a8-8cb0-4e94-a025-611c78341b90" />
 
 # Comment corriger les aberrations optiques:
