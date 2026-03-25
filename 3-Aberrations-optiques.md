@@ -38,7 +38,7 @@ Une association de lentilles convegentes et divergentes avant et après l'object
 
 <img src="https://github.com/user-attachments/assets/8e647a5f-d505-4210-8c99-36cd516535e8" 
      width="400" 
-     style="border: 20px solid lightblue;"/>
+     style="border: 20px solid white;"/>
 
 -L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
 
