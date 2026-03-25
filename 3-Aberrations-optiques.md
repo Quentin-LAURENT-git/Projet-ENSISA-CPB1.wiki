@@ -29,7 +29,9 @@ Cette aberration peut prendre la forme d'un barillet (voir schéma) ou d'un cous
 Dans les deux cas une aberration de distorsion se caractérise par une déformation des lignes droites en périphérie de l'image.
 
 - Figure 3 Schema d'une aberration de distortion :
-<img width="50%" height="20%" alt="Géométriques" src="https://github.com/user-attachments/assets/486277c2-9927-4b2b-98d2-650f9b17a2e5" />
+
+<img width="1419" height="384" alt="Aberrations de distortion" src="https://github.com/user-attachments/assets/f5c1800f-8e84-41c2-8afe-2eb3d5583c28" />
+
 
 -L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
 
