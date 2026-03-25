@@ -36,9 +36,8 @@ Une association de lentilles convegentes et divergentes avant et après l'object
 
 - figure 4 : Schema des différents types de distortion en fonction de la position du diaphragme par rapport à la lentille :
 
-<img src="https://github.com/user-attachments/assets/8e647a5f-d505-4210-8c99-36cd516535e8" 
-     width="400" 
-     style="border: 20px solid white;"/>
+<img width="1280" height="1146" alt="Lens_distortion" src="https://github.com/user-attachments/assets/0a5b8e12-9f5d-4fb2-9412-06c3e4722d02" />
+
 
 -L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
 
