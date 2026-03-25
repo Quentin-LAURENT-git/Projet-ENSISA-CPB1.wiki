@@ -49,7 +49,7 @@ Une association de lentilles convegentes et divergentes avant et après l'object
 
 Il existe plusieurs moyens de minimiser les aberrations optiques :
 
-- Post traitement  ([Corrections logicielles](3-Corrections-optiques-logicielles))
+- Post traitement  ([Corrections logicielles](4-Corrections-optiques-logicielles))
 - Utiliser des lentilles achromatiques ou apochromatiques.
 - Diminuer l'ouverture du  diaphragme afin de réduire les rayons lumineux qui entrent dans la périphérie de l'objectif.
 
