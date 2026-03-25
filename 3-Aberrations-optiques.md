@@ -5,7 +5,7 @@ Afin de pouvoir mesurer des objets de manière précise, il est important d'iden
 Dans le cas parfait, lorsque la lumière passe dans l’objectif, celle-ci est déviée de façon uniforme sans créer de distorsion, le capteur reçoit donc une image identique et à l’envers de l’objet.
 Ici, on prend pour exemple un objectif avec une focale fixe de 50 mm et une ouverture maximale de f/1.8.
 
-- Figure 1: Schema du cas idéal sans aberrations (Source : [wikipédia](https://fr.wikipedia.org/wiki/Distorsion_(optique)#/media/Fichier:Lens_distorsion.svg) )
+- Figure 1: Schema du cas idéal sans aberrations 
 <img width="50%" height="20%" alt="CasParfait" src="https://github.com/user-attachments/assets/815c972f-1f7d-403d-a0a9-ff0093b21533" />
 
 
@@ -34,7 +34,7 @@ Cette aberration peut prendre la forme d'un barillet ou d'un coussinet en foncti
 Dans les deux cas une aberration de distorsion se caractérise par une déformation des lignes droites en périphérie de l'image.
 Une association de lentilles convegentes et divergentes avant et après l'objectif permettent de minimiser la distortion.
 
-- figure 4 : Schema des différents types de distortion en fonction de la position du diaphragme par rapport à la lentille :
+- figure 4 : Schema des différents types de distortion en fonction de la position du diaphragme par rapport à la lentille : (Source : [wikipédia](https://fr.wikipedia.org/wiki/Distorsion_(optique)#/media/Fichier:Lens_distorsion.svg) )
 
 <img width="50%" height="20%" alt="Lens_distortion" src="https://github.com/user-attachments/assets/0a5b8e12-9f5d-4fb2-9412-06c3e4722d02" />
 
