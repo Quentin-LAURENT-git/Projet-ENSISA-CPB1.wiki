@@ -1,4 +1,4 @@
-# Mesure de la largeur et de la hauteur de l'objet :
+# Mesure de la largeur et de la hauteur maximale de l'objet :
 
 ## Mesures sans calibration optique logicielle :
 
