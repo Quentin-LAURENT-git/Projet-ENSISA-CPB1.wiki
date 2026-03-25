@@ -35,12 +35,11 @@ Dans les deux cas une aberration de distorsion se caractérise par une déformat
 Une association de lentilles convegentes et divergentes avant et après l'objectif permettent de minimiser la distortion.
 
 - figure 4 : Schema des différents types de distortion en fonction de la position du diaphragme par rapport à la lentille :
-<div style="background-color: white; display: inline-block; padding: 10px;">
-  <img alt="Lens_distorsion"
-       src="https://github.com/user-attachments/assets/8e647a5f-d505-4210-8c99-36cd516535e8"
-       style="width: 50%; height: auto;">
-</div>
 
+
+  <span style="background-color: lightgray; padding: 10px; display: inline-block;">
+    <img src="https://github.com/user-attachments/assets/8e647a5f-d505-4210-8c99-36cd516535e8" width="400"/>
+  </span>
 
 -L'aberration de coma affecte les points lumineux qui lorsqu'ils ne sont pas alignés avec l'axe optique apparaissent comme des taches en forme de comète
 
