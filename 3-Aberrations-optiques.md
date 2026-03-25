@@ -5,7 +5,7 @@ Afin de pouvoir mesurer des objets de manière précise, il est important d'iden
 Dans le cas parfait, lorsque la lumière passe dans l’objectif, celle-ci est déviée de façon uniforme sans créer de distorsion, le capteur reçoit donc une image identique et à l’envers de l’objet.
 Ici, on prend pour exemple un objectif avec une focale fixe de 50 mm et une ouverture maximale de f/1.8.
 
-- Figure 1: Schema du cas idéal sans aberrations
+- Figure 1: Schema du cas idéal sans aberrations (Source : [wikipédia](https://fr.wikipedia.org/wiki/Distorsion_(optique)#/media/Fichier:Lens_distorsion.svg)
 <img width="50%" height="20%" alt="CasParfait" src="https://github.com/user-attachments/assets/815c972f-1f7d-403d-a0a9-ff0093b21533" />
 
 
