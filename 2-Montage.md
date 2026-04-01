@@ -2,7 +2,7 @@
 
 - On positionne l'appareil sur un trépied réglé à l'aide d'un niveau à bulle de hauteur connue d= ... cm 
 
-- Le capteur doit être parallèle à la surface sur laquelle le trépied est positionné.
+- Le capteur doit être parallèle à la surface sur laquelle l'objet est placé.
 
 - On utilise une grille pour pouvoir corriger la perspective.
 
