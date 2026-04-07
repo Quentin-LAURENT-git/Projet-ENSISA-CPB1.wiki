@@ -7,6 +7,11 @@ Cette étape n’a besoin d’être réalisée qu’une seule fois car on ne mod
 ## B.2-Application de la correction sur la vidéo
 Une fois les paramètres de calibration obtenus, ils peuvent être appliqués à chaque image de la vidéo afin de corriger les déformations de l’optique. Dans le cadre d’un traitement vidéo, il faut préparer à l’avance les tables de correspondance géométrique, puis d’utiliser ces tables pour corriger chaque frame de manière plus efficace.
 À l’issue de cette étape, les images obtenues sont géométriquement plus cohérentes. Cette correction reste toutefois insuffisante pour la mesure, car elle ne supprime pas encore l’effet de perspective lié à l’inclinaison de la caméra par rapport à la table.
+# C-Correction de la perspective
+## C.1-Origine du problème
+Même après correction optique, la table n’est pas observée selon un axe parfaitement vertical. La caméra étant légèrement inclinée, le plan de la table apparaît déformé dans l’image. Ainsi les objet ne seront pas représenté fidèlement a la réalité. Cette déformation entraîne une variation de l’échelle dans l’image et empêche d’utiliser directement les pixels comme base de mesure.
+## Homographie
+La correction de perspective repose sur le calcul d’une homographie, c’est-à-dire une transformation géométrique qui relie deux vues d’un même plan. Pour calculer cette transformation, il est nécessaire de connaître plusieurs points de référence. pour ce faire, nous allons sélectionner 4 point de notre damier qui forment un rectangle puis nous allons relever leurs coordonnées sur l'image. Ces points sont ensuite associés à leurs positions réelles dans un repère rectangulaire idéal. À partir de ces correspondances, on calcule une matrice de transformation qui permet de redresser le plan. Cette matrice est ensuite appliquée à chaque frame de la vidéo afin de produire une image corrigée de la perspective.
 
 
 
