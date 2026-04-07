@@ -2,7 +2,9 @@
 L’objectif de cette partie est de corriger les déformations géométriques introduites par le système d’acquisition vidéo afin d’obtenir une image exploitable et donc des mesures fiables. Dans notre cas, la caméra est fixée sur un trépied et filme la scène vers le bas, mais elle ne peut pas être parfaitement perpendiculaire au support. On a donc deux types d’erreurs géométriques à corriger : les déformations liées à l’optique de la caméra ainsi que la déformation de perspective due à l’inclinaison de l’appareil photo.
 # B-Correction des distorsions optiques
 ## B.1-Calibration de la caméra
-
+La correction des déformations optiques nécessite une phase préalable de calibration. Cette étape consiste à utiliser un motif de référence connu : ici un damier. À partir des points de ce damier , OpenCV calcule les paramètres interne de la caméra (matrice caméra )ainsi que les coefficients de distorsion.
+Cette étape n’a besoin d’être réalisée qu’une seule fois car on ne modifie pas la caméra, l’objectif, la focale et la mise au point.
+## B.2-Application de la correction sur la vidéo
 
 
 
